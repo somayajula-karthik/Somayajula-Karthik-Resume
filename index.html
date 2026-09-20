@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somayajula Karthik - Cybersecurity Researcher & Full-Stack Developer</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.4;
+            color: #333;
+            background: #fff;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            color: #2c3e50;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .header .title {
+            font-size: 18px;
+            color: #34495e;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            font-size: 12px;
+            color: #555;
+            line-height: 1.5;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 1px solid #bdc3c7;
+            padding-bottom: 5px;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+        
+        .section h3 {
+            color: #34495e;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            margin-top: 15px;
+        }
+        
+        .section h3:first-child {
+            margin-top: 0;
+        }
+        
+        .section p, .section li {
+            font-size: 12px;
+            margin-bottom: 6px;
+            text-align: justify;
+        }
+        
+        .section ul {
+            margin-left: 15px;
+            margin-bottom: 10px;
+        }
+        
+        .section li {
+            margin-bottom: 4px;
+        }
+
+        .work-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 5px;
+        }
+        
+        .work-title {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 13px;
+        }
+        
+        .work-role {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 12px;
+        }
+        
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 5px;
+        }
+        
+        .project-title {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 13px;
+        }
+        
+        .project-role {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 12px;
+        }
+
+        .technologies {
+            font-style: italic;
+            color: #555;
+            font-size: 11px;
+            margin-bottom: 8px;
+        }
+
+        .course-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 5px;
+        }
+
+        .course-title {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 13px;
+        }
+        
+        .course-resource {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 12px;
+        }
+
+        .coursework {
+            font-style: italic;
+            color: #555;
+            font-size: 11px;
+            margin-bottom: 8px;
+        }
+
+        .github-link {
+            font-weight: bold;
+            color: #3498db;
+            font-size: 11px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        
+        .skill-category {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 12px;
+        }
+        
+        .skill-list {
+            font-size: 12px;
+            color: #555;
+        }
+        
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+        
+        .education-title {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 13px;
+        }
+        
+        .education-details {
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 8px;
+        }
+        
+        .download-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            z-index: 1000;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        
+        .download-btn:hover {
+            background: #2980b9;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+            }
+            
+            .download-btn {
+                display: none;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="./Somayajula_Karthik_Resume.pdf" target="_blank" class="download-btn">
+    Download PDF
+    </a>
+    
+    <div class="header">
+        <h1>Somayajula Karthik</h1>
+        <div class="title">Cybersecurity Researcher & Full-Stack Developer</div>
+        <div class="contact-info">
+            <strong>Location:</strong> Hyderabad, Telangana, India<br>
+            <strong>Email:</strong> somayajulakarthik97@gmail.com | <strong>Mobile:</strong> +91 7396252914<br>
+            <strong>My Portfolio:</strong> <a href="https://karthik-com.github.io" target="_blank" rel="noopener noreferrer">karthik-com.github.io/Somayajula-Karthik-portfolio/</a> | 
+            <strong>GitHub:</strong> <a href="https://github.com/karthik-com" target="_blank" rel="noopener noreferrer">karthik-com</a><br>
+            <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/somayajula-karthik-b346821b5/" target="_blank" rel="noopener noreferrer">Somayajula Karthik</a> | 
+            <strong>LeetCode:</strong> <a href="https://leetcode.com/u/somayajulakarthik97/" target="_blank" rel="noopener noreferrer">somayajulakarthik97</a> | <strong>TryHackMe:</strong> <a href="https://tryhackme.com/p/karthiksoma" target="_blank" rel="noopener noreferrer">karthiksoma</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Professional Summary</h2>
+        <p>Pursuing M.Tech in Cyber Security with hands-on experience in Web Development and Manual Testing, along
+with a strong interest in cloud and application security. Passionate about collaborating with technology-driven
+teams, building secure and scalable solutions, and continuously learning emerging technologies. Actively
+improving problem-solving and cyber security skills through platforms like LeetCode, TryHackMe, and GitHub
+while seeking opportunities to grow as a versatile technology professional.</p>
+    </div>
+
+    <div class="section">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+    <div class="skill-category">Cybersecurity</div>
+    <div class="skill-list">Penetration Testing, Vulnerability Assessment, Malware Analysis, Digital Forensics, Web
+Application Security, Metasploit, OWASP, Threat Analysis, Cryptographic Techniques, Network Security, Cloud
+Security, Secure Communication, Secure Authentication</div>
+    </div>
+        <div class="skills-grid">
+            <div class="skill-category">Programming Languages:</div>
+            <div class="skill-list">Python, JavaScript</div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category">Web Development:</div>
+            <div class="skill-list">HTML, CSS, Bootstrap, Tailwind CSS</div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category">Frameworks:</div>
+            <div class="skill-list">Django, React.js, Node.js, Express.js, Flask</div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category">Database Technologies:</div>
+            <div class="skill-list">MySQL, PostgreSQL, MongoDB</div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category">Authentication & Security:</div>
+            <div class="skill-list">OAuth 2.0, JWT Authentication, Passport.js</div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category">Tools & Technologies:</div>
+            <div class="skill-list">Git, GitHub, Linux (Kali Linux, Ubuntu), Nmap, Burp Suite, Wireshark, Hydra, AWS, Data
+Analytics, Power BI, Microsoft Excel</div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category">APIs & Integration:</div>
+            <div class="skill-list">RESTful APIs, Flask APIs, API Integration</div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category">Testing & QA:</div>
+            <div class="skill-list">Manual Testing, Regression Testing, Functional Testing, API Testing, Postman, Selenium</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Work Experience</h2>
+        <div class="work-header">
+            <div class="work-title">Manual QA Tester</div>
+            <div class="work-role">Mainavi Global Solutions | Hyderabad, Telangana | Nov 2024 – Oct 2025</div>
+        </div>
+        <ul>
+            <li>Tested web and mobile applications across multiple browsers and devices.</li>
+            <li>Logged detailed bug reports in Builder Tracker with screenshots and reproduction steps.</li>
+            <li>Executed manual test cases, performed regression and smoke testing.</li>
+            <li>Collaborated with developers and product managers in Agile/Scrum teams to ensure quality deliverables.</li>
+            <li>Participated in daily stand-ups and sprint planning, contributing to the design of test cases and feedback.</li>
+        </ul>
+        <div class="work-header">
+            <div class="work-title">Web Developer Intern</div>
+            <div class="work-role">Baskethunt Pvt Lmt | Remote | May 2025 - Aug 2022</div>
+        </div>
+        <ul>
+            <li>Worked on customizing and maintaining the Moodle and WordPress platforms for the delivery of educational
+content.</li>
+            <li>Implemented plugins, updated themes, and configured LMS modules to enhance user experience</li>
+            <li>Collaborated with content creators and IT teams to streamline workflows and improve site usability</li>
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2>Education</h2>
+            <div class="education-header">
+        <div class="education-title">Master of Technology in Cybersecurity</div>
+    </div>
+    <div class="education-details">University College of Engineering, Osmania University | Full-time | Oct 2025 – Present</div>
+    <p><strong>Relevant Coursework:</strong>  Malware Analysis, Penetration Testing, Vulnerability Assessment, Web Security, Cryptography, Digital Forensics, Secure Software Development, Cloud Security</p>
+    <br>
+    <div class="education-header">
+            <div class="education-title">Bachelor of Technology in Computer Science Engineering</div>
+        </div>
+        <div class="education-details">Anurag College of Engineering, JNTUH | CGPA: 7.0</div>
+        <p><strong>Relevant Coursework:</strong> Problem Solving, Operating System, Database Management System, Data Structures & Algorithms</p>
+    </div>
+
+    <div class="section">
+        <h2>Achievements</h2>
+        <ul>
+            <li><strong>UGC NET June 2026:</strong> Score - 166/300 | Qualified for Assistant Professor & Admission to Ph.D</li>
+            <li><strong>TG PGECET 2025:</strong> Rank - 88 | Percentile - 99</li>
+        </ul>
+
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        <div class="project-header">
+        <div class="project-title">Quantum Secure Email Client Application</div>
+        <div class="project-role"><a href="https://github.com/karthik-com/QuMail-Quantum-Secure-Email-Application" target="_blank" rel="noopener noreferrer">View Project on GitHub</a></div>
+        </div>
+        <div class="technologies">
+        Tech Stack: Python, Django, React + Vite, Tailwind CSS, MongoDB, JWT, Qiskit, Cryptography Libraries, AWS
+SNS
+        </div>
+        <ul>
+        <li>Developed a secure email communication application using Quantum Key Distribution (QKD) simulation with
+the BB84 protocol for secure key generation.</li>
+        <li>Implemented AES encryption in GCM mode to provide confidentiality and authenticated encryption for email
+messages.</li>
+        <li>Implemented OTP-based receiver verification for message decryption, with OTPs securely delivered to the
+receiver’s mobile number using AWS SNS.</li>
+        <li>Implemented JWT-based user authentication and secure data storage for managing user accounts and email
+communication.</li>
+        <li>Designed a responsive email interface for composing, sending, receiving, and securely managing emails.</li>
+        <li>Explored quantum-safe security concepts, secure communication protocols, and cyber threat mitigation through
+the integration of QKD, AES-GCM, JWT authentication, and OTP verification.</li>
+        </ul>
+
+        <div class="project-header" style="margin-top: 15px;">
+            <div class="project-title">Web Application Security Assessment & VAPT</div>
+           
+        </div>
+        <div class="technologies">Tech Stack: Attack Surface Management (ASM), Vulnerability Assessment, VAPT, Nmap, Nuclei, OWASP, Amass,
+WhatWeb</div>
+        <ul>
+            <li>Conducted authorized Attack Surface Management and VAPT of a college web infrastructure, identifying exposed assets, services, and security vulnerabilities.</li>
+            <li>Performed reconnaissance, service enumeration, vulnerability assessment, and web application security testing using industry-standard security tools.</li>
+            <li>Prepared a detailed VAPT report documenting findings, evidence, severity, impact, and remediation recommendations.</li>
+        </ul>
+        
+                
+        <div class="project-header" style="margin-top: 15px;">
+            <div class="project-title">Image Steganography using LSB</div>
+            <div class="project-role"><a href="https://github.com/karthik-com/Image_Steganography_using_LSB_python_django" target="_blank" rel="noopener noreferrer">View Project on GitHub</a></div>
+        </div>
+        <div class="technologies">Tech Stack: Python, Django, HTML, CSS, Bootstrap, MySQL.</div>
+        <ul>
+            <li>Developed a secure web application to hide and retrieve secret messages within image files using LSB (Least
+Significant Bit) technique.</li>
+            <li>Integrated user authentication, secure file handling.</li>
+        </ul>
+        
+
+        <div class="project-header" style="margin-top: 15px;">
+            <div class="project-title">Tweet-Based Bot Detection using Big Data Analytics</div>
+            <div class="project-role"><a href="https://github.com/karthik-com/Tweet-Based-Bot-Detection-using-Big-Data-Analytics" target="_blank" rel="noopener noreferrer">View Project on GitHub</a></div>
+        </div>
+        <div class="technologies">Tech Stack: Python, Django, Machine Learning, Pandas, Scikit-learn, HTML, CSS.</div>
+        <ul>
+            <li>Built an ML-based system to classify tweets as bot-generated or human-generated.</li>
+            <li>Achieved 95% accuracy using Naive Bayes and SVM.</li>
+        </ul>
+    </div>
+    <div class="section">
+        <h2>Courses</h2>
+        <div class="course-header">
+        <div class="course-title">The Complete Full-Stack Web Development Bootcamp</div>
+        <div class="course-resource">Udemy</div>
+        </div>
+        
+        <div class="coursework">Coursework: HTML, CSS, Bootstrap, JavaScript, Node.js, React.js, SQL, PostgreSQL.</div>
+        <div class="course-header">
+        <div class="course-title">100 Days of Code: The Complete Python Pro Bootcamp</div>
+        <div class="course-resource">Udemy</div>
+        </div>
+        
+        <div class="coursework">Coursework: Python Programming, OOPs, Tkinter, Web Scraping, Selenium, Data Science</div>
+    </div>
+
+</body>
+</html>
